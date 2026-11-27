@@ -7,7 +7,7 @@ LiquidCrystal_I2C lcd(0x27, 20, 4);
 const char *SSID = "SENAI EDUCACIONAL";
 const char *SENHA = "info@134";
 
-const char *BROKER = "broker.emqx.io";
+const char *BROKER = "54.211.154.89"; // IP publico da maquina
 const int PORTA = 1883;
 const char *TOPICO_SUB = "Senai134/topico";
 
